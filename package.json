@@ -1,0 +1,12 @@
+{
+  "name": "doc-generator-request",
+  "version": "1.0.0",
+  "description": "API Node simples que retorna um objeto padrao com conteudo em base64",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
